@@ -52,16 +52,4 @@ El servidor `mysql-2773bfae-mysql-p1.g.aivencloud.com` ya no existe (el DNS resp
 por eso el programa usa la base local, que tiene las mismas tablas y columnas.
 Si el profesor da un servidor nuevo, solo se cambian las tres líneas del `.env`. El código no se toca.
 
-## Subir a GitHub
 
-```bash
-cd ~/Downloads/Tarea4GestionUsuarios
-git init
-git add .
-git status
-git commit -m "Tarea 4: login y gestión de usuarios con Java Swing y MySQL"
-git branch -M main
-git remote add origin https://github.com/M3lvycm/Tarea4---P1.git
-git push -u origin main
-```
-En `git status` el archivo `.env` NO debe aparecer (está en `.gitignore`).
